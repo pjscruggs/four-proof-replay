@@ -1,0 +1,10 @@
+This download preserves the measurements and row order. Selected source
+text from the original GRH and Resolution releases is omitted because
+redistribution permission has not been verified. Empty fields listed
+below represent omissions. Consult the pinned sources for those lines.
+Rebuilding from original archives can restore the text. See also
+THIRD_PARTY_NOTICES.txt for licenses and upstream credits.
+
+GLN-audit/hKs.tsv omits text in 24 rows.
+four-proof-replay/credits/lookalikes.tsv omits text in 12 rows.
+four-proof-replay/fixed-overruns.tsv omits C_on_A in 64 rows.

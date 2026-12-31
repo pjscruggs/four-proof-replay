@@ -1,0 +1,14 @@
+# Keep research inputs, generated jobs and build products local.
+cache/
+jobs.txt
+*.tar.gz
+*.sqlite*
+*.zip
+*.exe
+*.o
+*.obj
+public/scan
+__pycache__/
+.venv/
+.ruff_cache/
+.pytest_cache/

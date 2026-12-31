@@ -1,0 +1,39 @@
+path	line	text
+AbcConjecture/Foundations/Preliminaries/Probability/Stein.lean	62	  have der : ∀ y ∈ uIcc v (v + x), HasDerivWithinAt (fun y => f y - y * f' v) (f' y - f' v) (uIcc v (v + x)) y :=
+AbcConjecture/Foundations/Preliminaries/Probability/Stein.lean	64	  have small : ∀ y ∈ uIcc v (v + x), ‖f' y - f' v‖ ≤ L * |x| := fun y hy =>
+AbcConjecture/NumberFields/Torelli/Jacobian/LocalPrimitive/ClosedForm.lean	149	  have hr : ∀ t ∈ uIcc (0 : ℝ) 1, c + t * (w - c) ∈ ball c r := fun t ht => by
+AbcConjecture/NumberFields/Torelli/Jacobian/LocalPrimitive/ClosedForm.lean	201	  have hr : ∀ t ∈ uIcc (0 : ℝ) 1, z + t * (w - z) ∈ U := fun t ht => by
+AbcConjecture/NumberFields/Torelli/Jacobian/LocalPrimitive/ClosedForm.lean	205	  have hderiv : ∀ t ∈ uIcc (0 : ℝ) 1, HasDerivAt (fun s : ℝ => F (z + s * (w - z)))
+AlgebraicGeometry/CurvesAndAbelianSchemes/Proofs/TateCurveAddition/RowSums.lean	567	  have hteluIcc : (∑ j ∈ Finset.Icc 1 d, Fz u ((d + 1 - j : ℕ) : ℤ))
+ArtinConjecture/GaloisFields/Analysis/StokesOnSimplices/StandardSimplex.lean	86	    have hm : ∀ τ ∈ uIcc 0 (1 - ∑ i, s i), k.insertNth τ s ∈ Setup.simp (n + 1) := fun τ hτ => by
+ArtinConjecture/GaloisFields/LFunctions/IsobaricSums/BoundedLogarithm.lean	216	    have mem : ((min k l : ℤ) : ℝ) + 1 / 2 ∈ Set.uIcc ((k : ℤ) : ℝ) l := by
+ArtinConjecture/GaloisFields/Topology/ConeHomotopy/RadialHomotopy.lean	107	    have hd : ∀ t ∈ uIcc (0 : ℝ) 1, HasDerivAt (fun u : ℝ => u ^ (n + 1) • om (p + u • (x - p)))
+AutomorphicForms/EigenvalueOneQuarter/ExactProducts/Basic/DegreeFamilies.lean	166	      V (ξ + ζ) (a + b) ∈ Set.uIcc (V ξ a) (V ζ b)) ∧
+AutomorphicForms/EigenvalueOneQuarter/ExactProducts/Basic/Main.lean	130	        V (ξ + ζ) (a + b) ∈ Set.uIcc (V ξ a) (V ζ b)) ∧
+AutomorphicForms/EigenvalueOneQuarter/ExactProducts/Model/Basic.lean	104	      V (ξ + η) (a + b) ∈ Set.uIcc (V ξ a) (V η b) := by
+AutomorphicForms/EigenvalueOneQuarter/Model/InvariantHeightModelPrice.lean	9	      V (ξ + ζ) (a + b) ∈ Set.uIcc (V ξ a) (V ζ b)) ∧
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	97	  between : ∀ a b, Z (a + b) ∈ uIcc (X a) (Y b)
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	694	  V (ξ + ζ) (a + b) ∈ Set.uIcc (V ξ a) (V ζ b)
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	1114	    V (ξ + ζ) (a + b) ∈ Set.uIcc (V ξ a) (V ζ b) := by
+AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/Examples/SplitPolynomial.lean	150	  have h0 : (0 : ℝ) ∈ Set.uIcc ((poly ℝ n).eval (pt i + -1)) ((poly ℝ n).eval (pt i + 1)) := by
+AutomorphicForms/GeneralLinear/NumberFields/LFunctions/Conductor/AtomAtZero.lean	140	  have p {y : ℝ} (hy : y ∈ uIcc (σ - 1 / 2) (σ + 3 / 2)) : y ^ 2 + x ^ 2 ≠ 0 := by
+AutomorphicForms/GeneralLinear/NumberFields/LFunctions/ParameterConductorBound/Zeros.lean	36	  have p {y : ℝ} (hy : y ∈ uIcc (3 / 2) (7 / 2)) : y ^ 2 + x ^ 2 ≠ 0 := by
+ForMathlib/Circuit/SortedArray.lean	72	    obtain ⟨u, near, between⟩ : ∃ u, (u ∈ y p ∨ u ∈ y (p + 1)) ∧ u ∈ Set.uIcc t w := by
+ForMathlib/ValuedLattice/RealFiltration/Sum.lean	14	    ⨅ t, x.step t ⊔ y.step (a + b - t) ∈ uIcc (x.step a) (y.step b) := by
+ForMathlib/ValuedLattice/RealFiltration/Sum.lean	36	    (x ∔ y).step (a + b) ∈ uIcc (x.step a) (y.step b) :=
+ForMathlib/ValuedLattice/RealFiltration/Sum.lean	61	theorem step_mem_uIcc_sort_shift (between : ∀ a b, z.step (a + b) ∈ uIcc (x.step a) (y.step b))
+ForMathlib/ValuedLattice/RealFiltration/Sum.lean	63	    z.step (a + b) ∈ uIcc (((x ⊓ y).translate s).step a) (((x ⊔ y).translate (-s)).step b) := by
+ForMathlib/ValuedLattice/RealFiltration/Sum.lean	64	  suffices ∀ a b, z.step (a + b) ∈ uIcc (x.step a ⊓ y.step a) (x.step b ⊔ y.step b) by
+ForMathlib/ValuedLattice/RealFiltration/Sum.lean	113	theorem dist_half_sq_le (between : ∀ a b, z.step (a + b) ∈ uIcc (x.step a) (y.step b))
+ForMathlib/ValuedLattice/RealFiltration/Sum.lean	127	      (P := fun u v => (∀ a b, z.step (a + b) ∈ uIcc (u.step a) (v.step b)) ∧ Φ u v ≤ Φ x y)
+ForMathlib/ValuedLattice/RealFiltration/Sum.lean	147	    (between : ∀ a b, z.step (a + b) ∈ uIcc (x.step a) (y.step b)) : z = x ∔ y := by
+Functoriality/SmallRank/EtaleCohomology/ProjectiveLineComparison/GluingRectangles.lean	170	  have hd : ∀ t ∈ uIcc a b, HasDerivAt (fun t : ℝ => log ((t : ℂ) * m + c)) (g t) t := by
+Functoriality/SmallRank/EtaleCohomology/ProjectiveLineComparison/GluingRectangles.lean	469	  have hd : ∀ t ∈ uIcc a b, HasDerivAt (fun t : ℝ => log ((t : ℂ) * m + c)) (g t) t := by
+GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean	18	    V (ξ + η) (a + b) ∈ Set.uIcc (V ξ a) (V η b)
+GaussianModel/AbcAndZeta/Model/Gaussian/Model/Steps.lean	71	theorem stepLattice_add_mem_uIcc (g a b n) : hJ.stepLattice (frame g (a + b)) n ∈
+GaussianModel/AbcAndZeta/Model/Gaussian/Model/Steps.lean	76	  have between (ξ) : V (a + b) ξ ∈ Set.uIcc (V a (2 * ξ)) (V b (2 * ξ)) := by
+GaussianModel/AbcAndZeta/Model/Gaussian/Model/Steps.lean	124	    hJ.step (frame g (a + b)) ∈ Set.uIcc (hJ.step (frame g a)) (hJ.step (frame g b)) :=
+GaussianModel/AllRanks/Zeros/ClassOfZero.lean	29	theorem eq_of_steps {X : Type} {r : ℤ → X} {j} (h : ∀ l ∈ Set.uIcc 0 j, l + 1 ∈ Set.uIcc 0 j → r (l + 1) = r l) : r j = r 0 := by
+GaussianModel/RankTwo/Congruence/FibreToQuadrics/MultiplicitySpread/EntropySums.lean	116	def Short (e ε μ δ x : ℝ) (h h' : ℝ → ℝ) : Prop := μ * h' (x / μ) ≤ h x + x * δ + min x μ - (1 - 30 * e) * min x 1 - if x ∈ Set.uIcc 1 μ then ε else 0
+GaussianModel/RankTwo/Congruence/FibreToQuadrics/MultiplicitySpread/GradedLattice.lean	77	  V.c G - V.c F + x * V.share θ F G + θ * (min x μ - (1 - 30 * e) * min x 1 - if x ∈ Set.uIcc 1 μ then ε else 0)
+Reciprocity/FontaineMazur/Ground/Slope/LatticeHarderNarasimhan.lean	146	    (t.lat Y Z).hn.step (a + b) ∈ uIcc (t.left (Y.hn.step a)) (t.right (Z.hn.step b)) :=

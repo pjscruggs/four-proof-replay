@@ -1,0 +1,6 @@
+snapshot	repository	cohort	date	revision	sha256	path
+lsernau--abc-lean	lsernau/abc-lean	targeted	2026-12-18T20:35:51Z	6b1a33c1a32933e35fb9584b09ac00f74f4eea16	c2cdb9d4a9c50ec1fff9cd3803b48245c3fa979b319a830013611a6c70796a3c	../../../lean-provenance-20261217/SERNAU-ABC/abc.tar.gz
+lsernau--grh-lean	lsernau/grh-lean	targeted	2026-11-25T20:38:07Z	72fead102f663d5c7a407964a13dc0cf9d977207	55b10ac94709eb3e00a3841b6c4e46c0ba6eefca9bda1f8f815f3b9630cfc3cd	../../../lean-provenance-20261217/refs/lsernau--grh-lean.tar.gz
+mathlib-GRH	leanprover-community/mathlib4	baseline	2026-08-21T12:04:53Z	0df444a360eaa60ab8c11dca51a86af692955474	4906567b829fea7e354022c603aeebead7dd2f4ad1a39a91cc42ffae5de46326	../../../lean-provenance-20261217/RESOLUTION/mathlib-pin.tar.gz
+leanprover-community--mathlib4	leanprover-community/mathlib4	baseline	2026-09-24T20:34:32Z	d13f23b723b8a846827a245b89c10fc7d3f11612	a8c019444a1edd6091d8416e492e218a311db340dafbea96c61c6dc358c28f05	../../../lean-provenance-20261217/refs/leanprover-community--mathlib4.tar.gz
+mathlib-abc	leanprover-community/mathlib4	library	2026-11-16T18:06:17Z	fc4f59e577feb1a4956671bc04ac18aaaf8cd842	0fe05bcc667f0b0dbcd7e7e10f4614a474eb6715bac250182d0281bb7c9c876f	../../../lean-provenance-20261217/SERNAU-ABC/mathlib.tar.gz

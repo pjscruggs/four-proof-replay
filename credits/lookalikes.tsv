@@ -1,0 +1,13 @@
+snapshot	path	line	substring	text
+november	lean/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsAdelicUnitaryGroupModelsEquiv.lean	16	AdelicModel	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsAdelicUnitaryGroupModelsEquiv.lean	156	AdelicModel	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsAdelicUnitaryGroupModelsEquivStatement.lean	8	AdelicModel	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsFundamentalDomainMeasureEq.lean	22	AdelicModel	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsFundamentalDomainMeasureEq.lean	71	AdelicModel	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/WeightedSupDriftOnOrthonormalFrames.lean	6	SubspaceHeight	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/WeightedSupDriftOnOrthonormalFrames.lean	252	SubspaceHeight	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/TorusHaarMeasure/ExistsDriftFunctionOrthonormalHermitianFrames.lean	9	SubspaceHeight	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/TorusHaarMeasure/ExistsSubspaceHeightGramDeterminant.lean	10	SubspaceHeight	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/TorusHaarMeasure/ExistsSubspaceHeightGramDeterminant.lean	39	SubspaceHeight	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/TorusHaarMeasure/ExistsSubspaceHeightGramDeterminantStatement.lean	2	SubspaceHeight	
+november	lean/src/Development/AbelianVarietyTheory/Proofs/TorusHaarMeasure/ExistsSubspaceHeightGramDeterminantStatement.lean	9	SubspaceHeight	

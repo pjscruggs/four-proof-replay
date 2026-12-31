@@ -1,0 +1,90 @@
+path	line	occurrences	text
+AutomorphicForms/EigenvalueOneQuarter/ExactProducts/Basic/DegreeFamilies.lean	163	1	  ∃ A : AdelicModel K, DimensionsMultiply A.action ∧ (∀ 𝔭, LengthsMultiply (A.lattices 𝔭)) ∧
+AutomorphicForms/EigenvalueOneQuarter/ExactProducts/Basic/Main.lean	127	1	    ∃ A : AdelicModel K, DimensionsMultiply A.action ∧ (∀ 𝔭, LengthsMultiply (A.lattices 𝔭)) ∧
+AutomorphicForms/EigenvalueOneQuarter/Model/InvariantHeightModelPrice.lean	5	1	theorem price_exists_invariant_height_model (K : Type) [Field K] [NumberField K] : ∃ A : AdelicModel K,
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	253	1	variable [NumberField K] (A : AdelicModel K)
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	1019	1	structure IsGood (A : AdelicModel K) : Prop where
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	1025	2	structure Extends (σ : K →+* K') (A : AdelicModel K) (A' : AdelicModel K') : Prop where
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	1035	1	    ∃ A : ∀ k, AdelicModel (F k), (∀ k, IsGood (A k)) ∧ ∀ k l (h : k ≤ l), Extends (f h) (A k) (A l) := by
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	1073	1	theorem proposition_one (Ω : Type) [Field Ω] [CharZero Ω] : ∃ A : ∀ K : Fields Ω, AdelicModel K.1,
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	1085	1	variable {K ι κ : Type} [Field K] [NumberField K] [Fintype ι] [Fintype κ] (A : AdelicModel K)
+AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean	1134	1	theorem Extends.boxDeg_le {K' : Type} [Field K'] [NumberField K'] {σ : K →+* K'} {A' : AdelicModel K'}
+GaussianModel/AbcAndZeta/Lift/Adelic/FiltrationHeight.lean	37	1	namespace AdelicModel
+GaussianModel/AbcAndZeta/Lift/Adelic/FiltrationHeight.lean	39	1	variable {F : Type} [Field F] [NumberField F] (A : AdelicModel F)
+GaussianModel/AbcAndZeta/Lift/Adelic/FiltrationHeight.lean	140	1	end AdelicModel
+GaussianModel/AbcAndZeta/Lift/Adelic/GoodReduction.lean	31	1	namespace AdelicModel
+GaussianModel/AbcAndZeta/Lift/Adelic/GoodReduction.lean	33	1	variable {F ι : Type} [Field F] [NumberField F] [Fintype ι] {A : AdelicModel F}
+GaussianModel/AbcAndZeta/Lift/Adelic/GoodReduction.lean	88	1	end AdelicModel
+GaussianModel/AbcAndZeta/Lift/Adelic/Reduction.lean	10	1	namespace AdelicModel
+GaussianModel/AbcAndZeta/Lift/Adelic/Reduction.lean	12	1	variable (A : AdelicModel F) (v : ResiduePoint (𝓞 F))
+GaussianModel/AbcAndZeta/Lift/Adelic/Reduction.lean	21	1	end AdelicModel
+GaussianModel/AbcAndZeta/Lift/Adelic/ReductionModuloPrime.lean	30	2	instance AdelicModel.isModP_fibre (A : AdelicModel F) (v : ResiduePoint (𝓞 F)) :
+GaussianModel/AbcAndZeta/Lift/Adelic/ReductionModuloPrime.lean	36	1	instance (A : AdelicModel F) (v : PadicPoint (𝓞 F)) : (A.fibre v).IsModP v.p := A.isModP_fibre v
+GaussianModel/AbcAndZeta/Lift/DigitPoint/DigitFiltration.lean	12	1	  DigitProfile Filter FastGrowingBounds Topology AdelicModel
+GaussianModel/AbcAndZeta/Lift/FibreHeight/Limit.lean	27	1	    (Λ : PoleDiscs (Option.elim · (.some s) b) σ) (A : AdelicModel F) :
+GaussianModel/AbcAndZeta/Lift/FiltrationCone/Defs.lean	59	1	structure FiltrationCone extends AdelicModel F
+GaussianModel/AbcAndZeta/Lift/FiltrationCone/GenericReduction.lean	56	1	open AdelicModel RealFiltration ValuedModule
+GaussianModel/AbcAndZeta/Lift/FullNorm/Main.lean	5	1	open NumberField Function Discrete CatZeroCone EuclideanCone ModP DigitProfile AdelicModel Set
+GaussianModel/AbcAndZeta/Lift/FullNorm/ShearSwap.lean	24	1	open AdelicModel
+GaussianModel/AbcAndZeta/Lift/Height/Lipschitz.lean	14	1	theorem AdelicModel.IsDefinableFiltration.truncate {F : Type} [Field F] [NumberField F]
+GaussianModel/AbcAndZeta/Lift/Height/Lipschitz.lean	15	1	    {A : AdelicModel F} {y : A.M.Filtration} {r h : ℝ} (hy : A.IsDefinableFiltration y r h)
+GaussianModel/AbcAndZeta/Lift/Pencil/Profiles.lean	99	1	open AdelicModel SpectralMeasure.PolynomialCoords
+GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean	12	1	structure AdelicModel extends GaussianModel K where
+GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean	22	2	attribute [instance] AdelicModel.isGenerated AdelicModel.isVarianceNormalized
+GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean	24	2	theorem AdelicModel.deg_nonpos (A : AdelicModel K) (S) : A.degree.deg S ≤ 0 := min_le_left ..
+GaussianModel/AbcAndZeta/Model/Adelic/Main.lean	27	2	theorem AdelicModel.nonempty : Nonempty (AdelicModel K) := by
+GaussianModel/AbcAndZeta/Model/Adelic/Pencil/LocalTerms.lean	65	1	namespace AdelicModel
+GaussianModel/AbcAndZeta/Model/Adelic/Pencil/LocalTerms.lean	67	1	variable (A : AdelicModel K) {u m : 𝓞 K} {S : Finset (HeightOneSpectrum (𝓞 K))}
+GaussianModel/AbcAndZeta/Model/Adelic/Pencil/LocalTerms.lean	132	1	end AdelicModel
+GaussianModel/AbcAndZeta/Model/Adelic/Reduction.lean	8	1	variable {K : Type} [Field K] [NumberField K] (A : AdelicModel K) (v : ResiduePoint (𝓞 K))
+GaussianModel/AbcAndZeta/Model/Adelic/Reduction.lean	32	1	namespace AdelicModel
+GaussianModel/AbcAndZeta/Model/Adelic/Reduction.lean	62	1	end AdelicModel
+GaussianModel/AbcAndZeta/Model/Adelic/SlopeInequalityForBoxes.lean	79	2	def AdelicModel.pairing {F : Type} [Field F] [NumberField F] (A : AdelicModel F) (u : 𝓞 F) :
+GaussianModel/AbcAndZeta/WittVanishing/DigitHeight/LargeDenominatorHeight.lean	96	1	namespace AdelicModel
+GaussianModel/AbcAndZeta/WittVanishing/DigitHeight/LargeDenominatorHeight.lean	100	1	variable {A : AdelicModel F} {D : ParabolicStructure A.M (Option (Fin (K + 1)))}
+GaussianModel/AbcAndZeta/WittVanishing/DigitHeight/LargeDenominatorHeight.lean	212	1	end AdelicModel
+GaussianModel/AbcAndZeta/WittVanishing/DigitHeight/OrdersOfMagnitude.lean	49	1	  have ⟨A⟩ := AdelicModel.nonempty F
+GaussianModel/AbcAndZeta/Zeta/CastelnuovoSeveri.lean	83	1	  obtain ⟨A⟩ := (AdelicModel.nonempty L).map FiltrationCone.mk
+Reciprocity/FontaineMazur/GrowingRank/BoundedHeight.lean	19	1	    ∀ X : AdelicModel F, DegAtLeast X (ordinary X.M (U h)) (-(((c + ε) * h + C) * card (α h)))) : HeightLE U c := by
+Reciprocity/FontaineMazur/GrowingRank/BoundedHeight.lean	26	1	    ∀ X : AdelicModel F, DegAtLeast X (ordinary X.M (U h)) (-((c * h + C) * card (α h)))) : HeightLE U c :=
+Reciprocity/FontaineMazur/GrowingRank/Defs.lean	49	1	  ∀ X : AdelicModel F, DegAtLeast X (ordinary X.M (U h)) (-(c' * h * card (α h)))
+Reciprocity/FontaineMazur/GrowingRank/Defs.lean	79	1	structure Formats.Beside {G : Ground Λ} {V : FieldDepths P F} {X : AdelicModel F} (Φ : Formats G V)
+Reciprocity/FontaineMazur/GrowingRank/DirectSumsOfCopies.lean	35	1	variable {K : Type} [Field K] [NumberField K] {X : AdelicModel K} {S S' : X.M.Sub ι} {U : X.M.Sub κ} {a b R : ℝ}
+Reciprocity/FontaineMazur/GrowingRank/DirectSumsOfCopies.lean	37	1	structure DegAtLeast (X : AdelicModel K) (S : X.M.Sub ι) (a : ℝ) : Prop where
+Reciprocity/FontaineMazur/GrowingRank/GroundExistence.lean	10	1	    ∀ {F : Type} [Field F] [NumberField F] {σ : F →+* AlgebraicClosure ℚ} {X : AdelicModel F} (R : TowerReading T σ X),
+Reciprocity/FontaineMazur/GrowingRank/LatticeLength.lean	35	1	variable (X : AdelicModel F) (𝔭 : HeightOneSpectrum (𝓞 F))
+Reciprocity/FontaineMazur/GrowingRank/LatticeLength.lean	37	1	"local notation ""𝐏"" => LocalLattices.place (AdelicModel.lattices X 𝔭)"
+Reciprocity/FontaineMazur/GrowingRank/LatticeLength.lean	180	1	theorem val_inf_lattice_ordinary (X : AdelicModel F) (𝔭) (U : J → Submodule F (ι → F)) (n : J → ℕ) :
+Reciprocity/FontaineMazur/GrowingRank/MatrixIndices/Blocks.lean	163	1	variable {K : Type} [Field K] [NumberField K] (X : AdelicModel K)
+Reciprocity/FontaineMazur/GrowingRank/MatrixIndices/Blocks.lean	201	1	    (X : AdelicModel K) (s : Finset _) (a : _ → ι → ℝ) (b : _ → κ → ℝ), (∀ 𝔭 j i, t j i ≠ 0 → a 𝔭 i ≤ b 𝔭 j) →
+Reciprocity/FontaineMazur/GrowingRank/MatrixIndices/Main.lean	11	1	variable {T : Tower} (V : Wide T) {F : Type} [Field F] [NumberField F] {σ : F →+* AlgebraicClosure ℚ} {X : AdelicModel F}
+Reciprocity/FontaineMazur/GrowingRank/MatrixIndices/SubspacesReadInLimit.lean	17	1	  {X : AdelicModel F} (R : TowerReading T σ X) (p : ∀ k, Slot (α k)) (S U : ∀ k, X.M.Sub (α k))
+Reciprocity/FontaineMazur/GrowingRank/MatrixIndices/SubspacesReadInLimit.lean	19	1	theorem extension_tile {L J κ : Type} [Field L] [NumberField L] [Fintype J] [Fintype κ] {τ : F →+* L} {Y : AdelicModel L}
+Reciprocity/FontaineMazur/Heights/Pencil.lean	318	1	theorem law_scale (A : AdelicModel K) {ε : ℝ} (pos : 0 < ε) : ∃ C : ℝ,
+Reciprocity/FontaineMazur/JetTransfer/Line/LimitsOfFamilies.lean	95	1	variable {F : Type} [Field F] [NumberField F] {X : AdelicModel F} {Λ : DepthSpace} {G : Ground Λ} {P : PrimeDepths Λ}
+Reciprocity/FontaineMazur/Model/DiagonalMatrices.lean	40	1	variable {K : Type} [Field K] [NumberField K] (X : AdelicModel K) {𝔭 : HeightOneSpectrum (𝓞 K)}
+Reciprocity/FontaineMazur/Model/Limit/Degree.lean	18	1	    (X : AdelicModel K) (s : Finset _) (a : _ → ι → ℝ) (b : _ → κ → ℝ),
+Reciprocity/FontaineMazur/Model/Limit/Field.lean	17	2	variable {L : Type} [Field L] [NumberField L] {τ : K →+* L} {X : AdelicModel K} {Y : AdelicModel L}
+Reciprocity/FontaineMazur/Model/Limit/Field.lean	29	1	structure TowerReading (T : Tower) (σ : K →+* AlgebraicClosure ℚ) (X : AdelicModel K) where
+Reciprocity/FontaineMazur/Model/Limit/Field.lean	45	1	variable {T : Tower} {σ : K →+* AlgebraicClosure ℚ} {X : AdelicModel K} (R : TowerReading T σ X)
+Reciprocity/FontaineMazur/Model/Points/Defs.lean	12	1	structure ReceivesFamilies (E : Bundle Λ) (V : FieldDepths P F) (X : AdelicModel F) where
+Reciprocity/FontaineMazur/Model/Points/Height.lean	18	1	variable {X : AdelicModel F} (π : ReceivesFamilies E V X) {R : ℕ}
+Reciprocity/FontaineMazur/Model/Points/Limit.lean	24	1	  {V : FieldDepths P F} {X : AdelicModel F} (π : ReceivesFamilies E V X)
+Reciprocity/FontaineMazur/Model/Points/Pairing.lean	49	1	theorem IsGrid.tendsto_degreeChange {X : AdelicModel F} {π : ReceivesFamilies E V X} {n z Z}
+Reciprocity/FontaineMazur/Model/Realisation.lean	44	1	variable {K : Type} [Field K] [NumberField K] {σ : K →+* AlgebraicClosure ℚ} {X : AdelicModel K}
+Reciprocity/FontaineMazur/Model/Tower/Defs.lean	13	2	    (X : AdelicModel K) (Y : AdelicModel L) extends X.M.Reduction f Y.M where
+Reciprocity/FontaineMazur/Model/Tower/Defs.lean	65	1	  model : ∀ k, AdelicModel (F k)
+Reciprocity/FontaineMazur/Model/Tower/Defs.lean	68	1	    ∃ X : AdelicModel K, IsGood X ∧
+Reciprocity/FontaineMazur/Model/Tower/Extension.lean	30	2	variable [NumberField K] [NumberField L] {X : AdelicModel K} {Y : AdelicModel L}
+Reciprocity/FontaineMazur/Model/Tower/Extension.lean	32	1	theorem length_eval (X : AdelicModel K) (𝔭) (φ : Formula K ι) {n : ℕ} {d : ι → ℕ} (le : ∀ i, d i ≤ n) :
+Reciprocity/FontaineMazur/Model/Tower/Extension.lean	97	2	    {f : K →+* L} {X : AdelicModel K} {Y : AdelicModel L} (h : ProfileModel.Extends f X Y) :
+Reciprocity/FontaineMazur/Model/Tower/Restriction.lean	11	1	theorem exists_restriction (σ : K →+* F) {Y : AdelicModel F} (good : IsGood Y) :
+Reciprocity/FontaineMazur/Model/Tower/Restriction.lean	12	1	    ∃ X : AdelicModel K, IsGood X ∧ Extends σ X Y := by
+Reciprocity/FontaineMazur/Model/Tower/Restriction.lean	57	1	      (Y : ∀ k, AdelicModel (F k)), (∀ k, IsGood (Y k)) ∧
+Reciprocity/FontaineMazur/Model/Tower/Restriction.lean	58	1	      ∀ {K : Type} [Field K] [NumberField K] (σ : K →+* Ω), ∃ X : AdelicModel K, IsGood X ∧
+Reciprocity/FontaineMazur/Model/VolumeProduct.lean	69	1	variable {K : Type} [Field K] [NumberField K] {X : AdelicModel K} (𝔭 : HeightOneSpectrum (𝓞 K))
+Reciprocity/FontaineMazur/Model/VolumeProduct.lean	71	1	"local notation ""L"" => LocalLattices.toIntegralStructure (AdelicModel.lattices X 𝔭)"
+Reciprocity/FontaineMazur/Model/VolumeProduct.lean	206	1	    {X : AdelicModel K} (good : IsGood X) {m : ℕ} {𝔭} (mem : 𝔭 ∈ primeSupport (m : 𝓞 K))
+Reciprocity/FontaineMazur/Model/VolumeProduct.lean	239	1	    {X : AdelicModel K} (good : IsGood X) {m : ℕ} {𝔭} (mem : 𝔭 ∈ primeSupport (m : 𝓞 K))
+Reciprocity/FontaineMazur/Primes/CastelnuovoSeveri.lean	13	1	  obtain ⟨A⟩ := (AdelicModel.nonempty L).map FiltrationCone.mk
+Reciprocity/FontaineMazur/Windows/FirstGround.lean	45	1	    {K : Type} [Field K] [NumberField K] {τ : K →+* AlgebraicClosure ℚ} {Y : AdelicModel K} (R₀ : TowerReading T τ Y)

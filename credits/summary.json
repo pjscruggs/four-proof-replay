@@ -1,0 +1,65 @@
+{
+  "commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "lean_paths": 129497,
+  "internal_imports": 344088,
+  "external_import_roots": {
+    "Mathlib": 28376,
+    "Lean": 3
+  },
+  "comparator_targets": 3858,
+  "results_targets": 29,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "solution": 129496,
+  "outside_solution": [
+    "Challenge"
+  ],
+  "lexical_flags": {
+    "Challenge.lean": {
+      "sorry": 516
+    }
+  },
+  "comments": 1,
+  "name_hits": {
+    "Anonymous": 4,
+    "anonymous": 2,
+    "Alpöge": 1,
+    "Claude": 1,
+    "Number Theory of Everything": 1
+  },
+  "mention_roots": {
+    "AutomorphicForms": 4,
+    "GaussianModel": 20,
+    "Reciprocity": 24
+  },
+  "mention_without_import": [],
+  "targets_reaching_model": {
+    "Results.Main": true,
+    "Results.Definitions": true,
+    "Results.Beyond": false,
+    "Results.All": true
+  },
+  "declaration_range": [
+    11,
+    20
+  ],
+  "comment_range": [
+    10,
+    10
+  ],
+  "file": "GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean",
+  "later_mathlib_files": {
+    "AbcConjecture": 1,
+    "AutomorphicForms": 3,
+    "ForMathlib": 191,
+    "GaussianModel": 211,
+    "Reciprocity": 9
+  },
+  "proof_matches": 52,
+  "theorem_statements_identical": 29,
+  "theorem_statements_whitespace": 29
+}

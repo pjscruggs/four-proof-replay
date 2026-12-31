@@ -1,0 +1,10 @@
+path	line	hit	excerpt
+AbcConjecture/Foundations/DiagonalArgument/Boxes/InstanceStep.lean	48	Anonymous	    (∀ x' ≤ x + 1, AnonymousTransfer D (i + 1) p (x + 1) x' w s (2 * (x + 2)) C₁) → Inst D i p x w s C := by
+AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean	25	Anonymous	def AnonymousTransfer (D i : ℕ) (p : UseSizes) (x x' w s q C : ℕ) : Prop := ∀ (J Kt : Type) [Fintype J] [Fintype Kt] (N k τ : ℕ),
+AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer.lean	99	Anonymous	    Swap D i p x x' w s → AnonymousTransfer D i p x x' w s q C := by
+AlgebraicGeometry/CurvesAndAbelianSchemes/Proofs/OpenCommand.lean	67	anonymous	      al := al.push (cur ++ short ++ u.replacePrefix base Name.anonymous, c)
+GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean	10	Alpöge	"-- Alpöge–Anonymous–Claude's cheekily-named Nov. 2026 ""Number Theory of Everything"""
+GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean	10	Anonymous	"-- Alpöge–Anonymous–Claude's cheekily-named Nov. 2026 ""Number Theory of Everything"""
+GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean	10	Claude	"-- Alpöge–Anonymous–Claude's cheekily-named Nov. 2026 ""Number Theory of Everything"""
+GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean	10	Number Theory of Everything	"-- Alpöge–Anonymous–Claude's cheekily-named Nov. 2026 ""Number Theory of Everything"""
+README.md	2	anonymous	anonymous,\

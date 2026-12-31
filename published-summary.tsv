@@ -1,0 +1,9 @@
+group	total	identical	sorted	unsorted	preserved_plus	reordered	missing
+AbcConjecture	822	816	313	503	0	0	6
+AbelianVarieties	170	170	58	112	0	0	0
+AlgebraicGeometry	38	38	38	0	0	0	0
+P	1220	1214	439	775	0	0	6
+Q	8	8	3	5	0	0	0
+R	38	38	38	0	0	0	0
+ZilberPink	204	204	66	138	0	0	0
+mixed	32	32	5	27	0	0	0

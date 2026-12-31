@@ -1,0 +1,10 @@
+scope	paths	nonblank	touched	GLN_covered	pct	GRH	Dec6	AAC	all_four
+definition	1	18	0	0	0.000000	0	0	0	0
+Adelic	14	1576	0	0	0.000000	0	0	0	0
+Model	60	7630	0	0	0.000000	0	0	0	0
+AbcAndZeta	341	53609	0	0	0.000000	0	0	0	0
+GaussianModel	26908	2914986	8	20.380061	0.000699	18.963395	0	2.416667	0
+mentions	48	7156	0	0	0.000000	0	0	0	0
+direct_importer	4	496	0	0	0.000000	0	0	0	0
+upstream	75	11361	1	4.575758	0.040276	0	0	4.575758	0
+downstream	2279	237499	2	5.859649	0.002467	5.859649	0	0	0

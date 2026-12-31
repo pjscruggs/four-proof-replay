@@ -1,0 +1,9 @@
+GLN_first	GLN_last	bit	doc	first	last	bijective	snippet
+11	20	8	346094	11	20	1	variable (K) in structure AdelicModel extends GaussianModel K where [isGenerated : toGaussianModel.IsGenerated] [isVarianceNormalized : toGaussianModel.IsVarianceNormalized] lattices : GlobalLattices action lattice_step_mem_uIcc : ∀ 𝔭 ξ η a b, letI V ζ c := (lattices 𝔭).lattice ((filtration (.ofCoeffs ζ)).step c) 1 V (ξ + η) (a + b) ∈ Set.uIcc (V ξ a) (V η b) degree : SubspaceHeight lattices toGau
+12	20	8	346094	12	20	1	structure AdelicModel extends GaussianModel K where [isGenerated : toGaussianModel.IsGenerated] [isVarianceNormalized : toGaussianModel.IsVarianceNormalized] lattices : GlobalLattices action lattice_step_mem_uIcc : ∀ 𝔭 ξ η a b, letI V ζ c := (lattices 𝔭).lattice ((filtration (.ofCoeffs ζ)).step c) 1 V (ξ + η) (a + b) ∈ Set.uIcc (V ξ a) (V η b) degree : SubspaceHeight lattices toGaussianModel.defin
+16	18	8	346094	16	18	1	lattice_step_mem_uIcc : ∀ 𝔭 ξ η a b, letI V ζ c := (lattices 𝔭).lattice ((filtration (.ofCoeffs ζ)).step c) 1 V (ξ + η) (a + b) ∈ Set.uIcc (V ξ a) (V η b)
+17	18	8	346094	17	18	1	letI V ζ c := (lattices 𝔭).lattice ((filtration (.ofCoeffs ζ)).step c) 1 V (ξ + η) (a + b) ∈ Set.uIcc (V ξ a) (V η b)
+17	17	8	346094	17	17	1	letI V ζ c := (lattices 𝔭).lattice ((filtration (.ofCoeffs ζ)).step c) 1
+18	18	8	346094	18	18	1	V (ξ + η) (a + b) ∈ Set.uIcc (V ξ a) (V η b)
+19	20	8	346094	19	20	1	degree : SubspaceHeight lattices toGaussianModel.definableSubspaces deg_action : ∀ g S, degree.deg ((action (.ofLocalPerm g)).app S) = degree.deg S
+20	20	8	346094	20	20	1	deg_action : ∀ g S, degree.deg ((action (.ofLocalPerm g)).app S) = degree.deg S

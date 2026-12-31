@@ -1,0 +1,65 @@
+block	GLN_module	GLN_start	offset	C_width	GLN_width	C_on_A	GLN_on_A
+291	AlgebraicGeometry.Resolution.Derivations.SmoothDerivBaseChange	106	25	94	115		  let instSplitBaseChangeRefinementWT : IsScalarTower Γ(X, W) (MvPolynomial (ULift.{u} (Fin d)) Γ(X, W)) Γ(Y, V) :=
+291	AlgebraicGeometry.Resolution.Derivations.SmoothDerivBaseChange	106	27	92	116		  let instTorusSumAbsolutelyConvergent : Algebra (MvPolynomial (ULift.{u} (Fin m) ⊕ ULift.{u} (Fin d)) k) Γ(Y, V) :=
+775	AlgebraicGeometry.Resolution.Coordinates.EtaleCoords	69	144	95	114		      Algebra.PreSubmersivePresentation.jacobian_eq_jacobiMatrix_det, hA, hAlgebraicNumbersComplex, ← hdet, hcomp]
+1124	AlgebraicGeometry.Resolution.Coordinates.SNCPrependHypersurface	465	13	83	102		  let instIsUnitaryEntryPolynomial : Algebra (MvPolynomial (ULift.{u} (Fin m)) k) Γ(X, U) := c.algebra
+1147	AlgebraicGeometry.Resolution.Coordinates.SNCChartNormalize	339	50	96	113		        (fun f hf => (mem_support_iff_forall_notMem_basicOpen Z hU₀aff hzU₀).mp hzZ f (le_preimage_slice_box hf))
+1405	AlgebraicGeometry.Resolution.Principalization.CertIsoChart	243	1	88	114		  intro k inst W p N μ Mem Z U hU H hH hNH hZH J hJnone hJcomp hLocalJacquetLanglandsExistence hJcert hJtrans W' e
+2254	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.PullbackCases	244	0	92	108		private noncomputable def markedOrderReductionDef4 {X Y : Scheme.{u}} (g : Y ⟶ X) [AlgebraicGeometry.Flat g]
+2257	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.PullbackCases	276	0	92	108		private noncomputable def markedOrderReductionDef1 {X Y : Scheme.{u}} (g : Y ⟶ X) [AlgebraicGeometry.Flat g]
+2257	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.PullbackCases	276	7	95	111		      ⟨markedOrderReductionDef4 g t hdead i hi prev.1 prev.2, deadStep_isPullback g t hdead i hi prev.1 prev.2⟩
+2258	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.PullbackCases	285	0	91	108		private noncomputable def markedOrderReductionDef5 {X Y : Scheme.{u}} (g : Y ⟶ X) [AlgebraicGeometry.Flat g]
+2260	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.PullbackCases	296	0	91	108		private noncomputable def markedOrderReductionDef3 {X Y : Scheme.{u}} (g : Y ⟶ X) [AlgebraicGeometry.Flat g]
+2264	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.PullbackCases	317	15	83	117		  have hmap : markedOrderReductionDef3 g t hdead e he 0 hj = e.isoZero.hom ≫ markedOrderReductionDef5 g t hdead := by
+2266	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.PullbackCases	352	4	86	103		        (t.toSeq.center t.length).comap (markedOrderReductionDef3 g t hdead e he j (le_of_lt hj)) := by
+2294	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.PullbackCases	826	4	90	103		        (t.toSeq.center t.length).comap (markedOrderReductionDef2 g t hdead e he j (le_of_lt hj)) := by
+2475	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.OrderBaseChangeStable	38	4	86	103		  have norms_le_uniformBound : IsPullback q (p ≫ pullback.snd T.structMap (specMapField T.base L f)) pB
+2475	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.OrderBaseChangeStable	38	13	90	107		  have hq : (pullback.fst pB (specMapField T.base L f)).base (norms_le_uniformBound.isoPullback.hom.base y)
+2491	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.OrderRedBaseChange	55	5	89	107		  refine ⟨PullbackComparison.ofData (PullbackComparison.markedOrderReductionDef7 g (BlowupData.ofSeq sD) ?_
+2501	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.OrderRedBaseChange	441	7	89	107		  refine ⟨PullbackComparison.ofData (PullbackComparison.markedOrderReductionDef7 g (BlowupData.ofSeq sD) ?_
+2548	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.OrderRedStepBaseChange	216	16	85	101		  have hordTop : ∀ (AsaiFrobeniusLemmas : (s.obj s.length).IdealSheafData) (y : ↥(s'.obj s'.length)),
+2548	AlgebraicGeometry.Resolution.Principalization.MarkedOrderReduction.OrderRedStepBaseChange	216	17	71	103		      orderAt (AsaiFrobeniusLemmas.comap c.topMap) y = orderAt AsaiFrobeniusLemmas (c.topMap.base y) :=
+2785	AlgebraicGeometry.Resolution.Principalization.Monomial.MonomialComponentsGeom	30	25	94	116		    obtain ⟨hDiscreteSeriesFourierCoeff, hDmax⟩ := (mem_irreducibleComponents_iff_isIrreducible_and_maximal _).mp hD
+2801	AlgebraicGeometry.Resolution.Principalization.Monomial.MonomialFlatBaseChange	151	22	91	113		  have hDiscreteSeriesFourierCoeff : IsIrreducible (closure ({g ξ'} : Set ↥X)) := isIrreducible_singleton.closure
+3104	AlgebraicGeometry.Resolution.Principalization.Monomial.MonomialLoopBaseChange	115	29	88	106		  have e := PullbackComparison.markedOrderReductionDef7 c.topMap (S.monomialOneStep hS).toBlowupData hdead
+3340	AlgebraicGeometry.Resolution.Principalization.OrderReduction.StarDescentDouble	110	2	98	116		    (hmc : StepTwoBaseChange₂.TunedMaxContactInvariant.{u}) (hsap : StepTwoBaseChange₂.SmoothAdmissiblePullback.{u})
+3340	AlgebraicGeometry.Resolution.Principalization.OrderReduction.StarDescentDouble	110	35	94	103		  refine StepTwoBaseChange₂.isStrictPullbackSeq_stepTwo hstar hin hmc hsap hinv P hmono A B hspec T hPT
+3341	AlgebraicGeometry.Resolution.Principalization.OrderReduction.StarDescentDouble	151	2	98	116		    (hmc : StepTwoBaseChange₂.TunedMaxContactInvariant.{u}) (hsap : StepTwoBaseChange₂.SmoothAdmissiblePullback.{u})
+3687	AlgebraicGeometry.Resolution.Principalization.OrderReduction.StepTwoFieldBaseChange	415	35	97	106		  have hFacts := StepTwoBaseChange₂.stepTwoLoopInvariant_stepTwoLoopSeq hstar hinv P hmono A B hspec T hPT
+3687	AlgebraicGeometry.Resolution.Principalization.OrderReduction.StepTwoFieldBaseChange	415	37	95	104		  have hFacts' := StepTwoBaseChange₂.stepTwoLoopInvariant_stepTwoLoopSeq hstar hinv P hmono A B hspec T'
+3794	AlgebraicGeometry.Resolution.Principalization.CertificateBasic	72	28	78	104		  · intro W p N μ Mem Z U hU H hH hNH hZH J hJnone hJcomp hLocalJacquetLanglandsExistence _ ih Mem' hsub
+3795	AlgebraicGeometry.Resolution.Principalization.CertificateBasic	115	24	76	102		  · intro W p N μ Mem Z U hU H hH hNH hZH J hJnone hJcomp hLocalJacquetLanglandsExistence _ ih Mem' hs
+4399	AlgebraicGeometry.Resolution.Descent.ChartFlatCompare	271	3	83	101		        IsPullback g (S'.resolutionDef21 j) (S.resolutionDef21 (F.reindex j)) (F.levelMap j hj) := by
+4415	AlgebraicGeometry.Resolution.Descent.ChartPushforward	166	10	92	101		  have : AlgebraicGeometry.IsClosedImmersion (S.resolutionDef21 i ≫ P.levelMap i hi) := inferInstance
+4415	AlgebraicGeometry.Resolution.Descent.ChartPushforward	166	11	96	114		  have hker : Scheme.Hom.ker (S'.resolutionDef21 i) = Scheme.Hom.ker (S.resolutionDef21 i ≫ P.levelMap i hi) := by
+4419	AlgebraicGeometry.Resolution.Descent.ChartPushforward	207	7	94	106		      _ = (P.descentDef4 0 (Nat.zero_le _)).hom ≫ (S'.resolutionDef21 0 ≫ S'.ambientSeq.isoZero.hom) := by
+4419	AlgebraicGeometry.Resolution.Descent.ChartPushforward	207	9	94	106		      _ = ((P.descentDef4 0 (Nat.zero_le _)).hom ≫ S'.resolutionDef21 0) ≫ S'.ambientSeq.isoZero.hom := by
+4426	AlgebraicGeometry.Resolution.Descent.ChartCenterFlat	27	8	94	103		    _ = ((S.ambientCenter (F.reindex j)).comap (F.levelMap j hj.le)).comap (S'.resolutionDef21 j) := by
+4457	AlgebraicGeometry.Resolution.Descent.EmbeddedAlgorithm	126	4	84	101		  have norms_le_uniformBound : IsPullback (D.baseChangeEmb K ≫ baseChangeStructMap D.ambientStruct K)
+4483	AlgebraicGeometry.Resolution.Descent.PresentedChartDescent	53	147	95	101		    have hAffineLeaf : IsAffine (opensCoprod H.ambient fun i => H.ambient.basicOpen ((ch i).func)) :=
+4570	AlgebraicGeometry.Resolution.Descent.GraphChartPresentation	236	110	86	101		      hInverseLocalLFactor, hGdef, Category.assoc, graphHom_over, ← Category.assoc, Scheme.homOfLE_ι]
+4688	AlgebraicGeometry.Resolution.Descent.PruneRel	59	5	92	101		    (prunedLength_le_of_center_top_iff s t hlen.symm (fun i hi => (descentField1 i (by omega)).symm))
+4820	AlgebraicGeometry.Resolution.Descent.PullbackSeqLevels	76	104	92	101		    hrlt, fun j hj => hrmono j (j + 1) hj (Nat.lt_succ_self j), hrlen, hD, hE, hF, descentField1, hH⟩
+5214	AlgebraicGeometry.Resolution.Isolation.ChartIsolationStep	83	13	89	107		        AgreeNear I (V (S.level i) ⟨⇑(S.resolutionDef21 i).base '' C, hC⟩) ((S.resolutionDef21 i).base ξ) ∧
+5247	AlgebraicGeometry.Resolution.Isolation.ChartInputs	107	1	95	103		    (C : Set ↥(S.resolutionDef17 (i + 1))) (η : ↥(S.resolutionDef17 (i + 1))) (hη : IsGenericPoint η C)
+5344	AlgebraicGeometry.Resolution.Resolution.AffineFrozenConditions	514	9	96	105		      IsClosed (Set.range ⇑((ExtractSetup.ofAffine A hemb hsnc hsm k Y pY).resolutionDef21 0).base) := by
+5344	AlgebraicGeometry.Resolution.Resolution.AffineFrozenConditions	514	14	92	101		        (⟨Set.range ⇑((ExtractSetup.ofAffine A hemb hsnc hsm k Y pY).resolutionDef21 0).base, hcl0⟩ :
+5390	AlgebraicGeometry.Resolution.Resolution.AffineCase	441	3	94	118		    ∀ i : ℕ, S.resolutionDef10 i ≫ S.resolutionDef21 0 ≫ S.levelStruct 0 = S.resolutionDef21 i ≫ S.levelStruct i := by
+5390	AlgebraicGeometry.Resolution.Resolution.AffineCase	441	14	79	101		          = S.resolutionDef14 j ≫ (S.resolutionDef10 j ≫ S.resolutionDef21 0 ≫ S.levelStruct 0) := by
+5393	AlgebraicGeometry.Resolution.Resolution.AffineCase	482	5	90	101		    (hSing : S.FrozenSingEqBoundary) (hResolutionDef7 : S.ResolutionDef7) (hMarks : S.ResolutionDef6)
+5393	AlgebraicGeometry.Resolution.Resolution.AffineCase	482	18	93	102		  have hmor : e.inv ≫ (S.frozenι i ≫ S.resolutionDef21 i) = T.ι ≫ (S.ambientCenter i).subschemeι := by
+5393	AlgebraicGeometry.Resolution.Resolution.AffineCase	482	61	92	101		  refine ResolutionDef8.of_jointly_surjective (reducedPreimage (S.frozenToBase i) (singularLocus pY))
+5395	AlgebraicGeometry.Resolution.Resolution.AffineCase	593	6	90	101		    (hSing : S.FrozenSingEqBoundary) (hResolutionDef7 : S.ResolutionDef7) (hMarks : S.ResolutionDef6)
+5439	AlgebraicGeometry.Resolution.Resolution.AffineExtractInputs	110	7	97	101		      irreducibleComponents ↥((ExtractSetup.ofAffine A hemb hsnc hsm k Y pY).resolutionDef17 i) := by
+5442	AlgebraicGeometry.Resolution.Resolution.AffineExtractInputs	153	23	93	102		    have himgCl : IsClosed (⇑(((affineSpaceChart hemb hsnc hsm k Y pY).toChartSetup A).resolutionDef21
+5463	AlgebraicGeometry.Resolution.Resolution.ChartExtract	104	3	92	101		        (T.resolutionDef21 i).base '' C ⊆ ((T.ambientCenter i).support : Set ↥(T.level i)) := Iff.rfl
+5504	AlgebraicGeometry.Resolution.Resolution.Extract	103	3	92	101		        (S.resolutionDef21 i).base '' C ⊆ ((S.ambientCenter i).support : Set ↥(S.level i)) := Iff.rfl
+5530	AlgebraicGeometry.Resolution.Resolution.ChartAliveTopology	82	9	93	102		  have hmem' : η ∈ ⇑(S.resolutionDef21 i).base ⁻¹' ((S.ambientCenter i).support : Set ↥(S.level i)) :=
+5530	AlgebraicGeometry.Resolution.Resolution.ChartAliveTopology	82	11	95	104		  have hsub : C ⊆ ⇑(S.resolutionDef21 i).base ⁻¹' ((S.ambientCenter i).support : Set ↥(S.level i)) := by
+5537	AlgebraicGeometry.Resolution.Resolution.ChartAliveTopology	296	2	96	104		    (C : Set ↥(S.resolutionDef17 (i + 1))) (hC : C ∈ irreducibleComponents ↥(S.resolutionDef17 (i + 1)))
+5637	AlgebraicGeometry.Resolution.Resolution.ExtractSingBoundary	311	1	85	109		    S.resolutionDef10 i ≫ S.resolutionDef21 0 ≫ S.levelStruct 0 = S.resolutionDef21 i ≫ S.levelStruct i := by
+5638	AlgebraicGeometry.Resolution.Resolution.ExtractSingBoundary	326	33	84	102		        isOpenImmersion_restrict_comp (S.blowdown j) (S.resolutionDef21 j) (S.resolutionDef21 (j + 1))
+5638	AlgebraicGeometry.Resolution.Resolution.ExtractSingBoundary	326	46	90	106		      have hclj : S.toChartSetup.Clear j ((S.resolutionDef21 j).base ((S.resolutionDef14 j).base a)) := by
+5654	AlgebraicGeometry.Resolution.Resolution.ChartTowers	53	10	85	104		      have e1 : S.resolutionDef10 (Nat.le_succ_of_le hb) = S.resolutionDef14 b ≫ S.resolutionDef10 hb :=
+5657	AlgebraicGeometry.Resolution.Resolution.ChartTowers	124	1	90	103		    ∃ e : S.resolutionDef17 0 ≅ Y, e.hom ≫ S.emb = S.resolutionDef21 0 ≫ S.ambientSeq.isoZero.hom := by
+5674	AlgebraicGeometry.Resolution.Resolution.ChartTowers	356	3	93	103		        W.frozenι s ≫ W.resolutionDef10 has ≫ (coprod.inl : W.resolutionDef17 a ⟶ W.totalSpace a) := by

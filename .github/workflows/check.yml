@@ -1,0 +1,25 @@
+name: Check replay
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -B lint.py
+      - run: python -m ruff format --check .
+      - run: python -B -m unittest -v
+      - run: python -B verify.py --tables-only
+      - run: node --check report/report.js
+      - run: python -B render.py && git diff --exit-code -- index.html
+      - run: sudo apt-get update && sudo apt-get install -y libarchive-dev
+      - run: g++ -std=c++20 -Wall -Wextra -Wpedantic -Werror -O2 public/scan.cpp -larchive -o public/scan
+      - run: python -B check_scanner.py public/scan

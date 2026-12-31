@@ -1,0 +1,7 @@
+snapshot	runs	public_paths	gln_paths	gln_tokens	gln_paths_literal	gln_tokens_literal	gln_paths_160	gln_tokens_160	maximum
+AndrewVSutherland--ecq-conductor-count	622	174	173	89421	110	34550	81	42020	924
+FireflySentinel--selberg-class-counterexamples	502	143	142	72617	88	28085	62	33637	924
+clareLab--math	2056	588	147	74557	91	28767	65	35067	924
+jbaelaw--tense-transcending-grammars-lean4	271	8	73	40978	46	15897	38	22011	852
+lsernau--abc-lean	699	198	197	98726	126	38034	87	43906	924
+all	4150	1111	197	98753	126	38182	87	43906	924

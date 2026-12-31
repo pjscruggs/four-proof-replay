@@ -1,0 +1,5 @@
+mode	scope	positions	shared_same	shared_changed	earlier_split	ambiguous	compact	expanded	numbered	other	distinct_compact	distinct_expanded	distinct_numbered	distinct_other
+final	all	430207	382645	1164	598	151	43729	0	1920	0	4981	0	155	0
+final	heading	4574	1178	0	10	26	3257	0	103	0	3234	0	101	0
+whole	all	430207	378767	443	2961	199	45606	219	1892	120	6620	36	206	44
+whole	heading	4574	1151	0	12	26	3278	0	103	4	3260	0	101	4

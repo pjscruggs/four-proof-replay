@@ -1,0 +1,10 @@
+scope	paths	nonblank	files_mentioning	occurrences	in_solution	matched_files	matched_any	GRH	Anonymous	Arithmetic
+definition_file	1	18	1	5	1	0	0	0	0	0
+Adelic_dir	14	1576	5	15	14	0	0	0	0	0
+Model_dir	60	7630	5	15	60	0	0	0	0	0
+AbcAndZeta_dir	341	53609	20	41	341	0	0	0	0	0
+GaussianModel_dir	26908	2914986	20	41	26908	8	20.3802	18.9635	0.0	2.4167
+mentions_AdelicModel_including_definition	48	7156	48	99	48	0	0	0	0	0
+direct_importers	4	496	3	7	4	0	0	0	0	0
+strict_upstream	75	11361	0	0	75	1	4.5758	0.0	0.0	4.5758
+strict_downstream	2279	237499	47	94	2279	2	5.8596	5.8596	0.0	0.0

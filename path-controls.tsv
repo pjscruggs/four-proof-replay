@@ -1,0 +1,13 @@
+scope	comparison	macro	GLN_files	matched	same_relative_path	pct
+ForMathlib	3-lines	all	767	329	269	42.894394
+ForMathlib	3-lines	later_mathlib	190	151	128	79.473684
+ForMathlib	3-lines	without	577	178	141	30.849220
+ForMathlib	80-tokens	all	767	326	265	42.503259
+ForMathlib	80-tokens	later_mathlib	190	148	128	77.894737
+ForMathlib	80-tokens	without	577	178	137	30.849220
+GaussianModel/AbcAndZeta	3-lines	all	341	198	100	58.064516
+GaussianModel/AbcAndZeta	3-lines	later_mathlib	211	114	55	54.028436
+GaussianModel/AbcAndZeta	3-lines	without	130	84	45	64.615385
+GaussianModel/AbcAndZeta	80-tokens	all	341	197	100	57.771261
+GaussianModel/AbcAndZeta	80-tokens	later_mathlib	211	108	51	51.184834
+GaussianModel/AbcAndZeta	80-tokens	without	130	89	49	68.461538

@@ -1,0 +1,13 @@
+Lean provenance, Part 2
+Four-proof replay software
+Copyright 2026 Patrick J. Scruggs
+
+The original replay software in four-proof-replay is licensed under the
+Apache License, Version 2.0 (see LICENSE). It includes the Python scripts
+and tests, the C++ scanner and lexer in public/, the HTML templates, CSS
+and JavaScript in report/, and the build and test configuration. The same
+terms apply to the software embedded in index.html.
+
+This grant excludes the article, report text, documentation, data tables,
+proof excerpts and files outside four-proof-replay/ in the evidence ZIP.
+See THIRD_PARTY_NOTICES.txt for upstream terms and credits.
